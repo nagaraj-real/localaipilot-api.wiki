@@ -4,7 +4,6 @@
 
 ![codechatimg](https://github.com/nagaraj-real/localaipilot-api/assets/17967313/d4a14961-2df2-45fd-883e-94beeb41cd67)
 
-
 ### 📝 Code completion
 
 | Keyboard Shortcuts | Shortcut	Description |
@@ -18,7 +17,7 @@ Note: Use LF line endings for proper formatting.
 ### Code completion with context
 
 This is an useful option if you want to add more context for code completion. 
-Provide the paths of files you want to include and the extension will use that as additional context while code completion.
+Provide the paths of files you want to include and the extension will use that as additional context during code completion.
 
 ![codecompletioncontextimg](https://github.com/nagaraj-real/localaipilot-api/assets/17967313/b9fb47a4-eef7-4d5f-bea5-f48c9c9708de)
 
