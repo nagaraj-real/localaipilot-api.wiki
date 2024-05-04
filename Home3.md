@@ -1,0 +1,6 @@
+![chathistory](https://github.com/nagaraj-real/localaipilot-api/assets/17967313/f730a88f-2bae-4c70-966a-8fe1009d8487)
+![codechat](https://github.com/nagaraj-real/localaipilot-api/assets/17967313/11263b0a-2584-4f4b-a75b-78f82edf83a2)
+![codecompletion](https://github.com/nagaraj-real/localaipilot-api/assets/17967313/86618fa7-2177-4ae0-83d7-10499ef7456e)
+![codecompletioncontext](https://github.com/nagaraj-real/localaipilot-api/assets/17967313/45f5f3cb-ffe6-4fce-9972-fe0d3aa9a061)
+![codeexplainreview](https://github.com/nagaraj-real/localaipilot-api/assets/17967313/64ee27a8-f504-4713-9fd8-8466fbded774)
+![documenqna](https://github.com/nagaraj-real/localaipilot-api/assets/17967313/f5f2c390-e434-445f-9a90-8ce1336798de)
