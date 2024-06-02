@@ -1,5 +1,7 @@
 ## 🚀 Quick Start 
-![badge](https://github.com/nagaraj-real/localaipilot-api/assets/17967313/612322a1-6344-400e-92ef-6433bdc377d3)
+![b](https://github.com/nagaraj-real/localaipilot-api/assets/17967313/4963e358-75b9-4ce3-aeaf-e0fcec2ddb60)
+
+
 
 ### 💭 Code chat
 
